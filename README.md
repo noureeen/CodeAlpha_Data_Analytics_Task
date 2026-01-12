@@ -17,5 +17,5 @@ I have successfully completed *Task 1 and Task 4*, demonstrating skills in Web S
 *Objective:* Perform a comparative sentiment analysis of major food delivery apps (*Zomato, Swiggy, UberEats*).
 - *Script:* Task_4_Sentiment_Analysis/food_delivery_sentiment.py
 - *Key Tech:* Google Play Scraper, VADER Sentiment, WordCloud, Matplotlib
-- *Outcome:* A comprehensive 6-panel dashboard visualizing user satisfaction, identifying common complaints (e.g., "Late Delivery"), and comparing app ratings using live data.
+- *Outcome:* A comprehensive 6 panel dashboard visualizing user satisfaction, identifying common complaints (e.g., "Late Delivery"), and comparing app ratings using live data.
 
